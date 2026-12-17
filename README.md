@@ -24,7 +24,7 @@ The output should report version 17 or newer.
 Windows PowerShell:
 
 ```powershell
-git clone --branch KenV3 https://github.com/9rtoria/CS3383-Project.git
+git clone --branch KenV3 https://github.com/15768365909/CS3383-Project.git
 cd CS3383-Project
 $env:SEED_DEMO="true"
 .\mvnw.cmd spring-boot:run
@@ -33,14 +33,13 @@ $env:SEED_DEMO="true"
 macOS / Linux:
 
 ```bash
-git clone --branch KenV3 https://github.com/9rtoria/CS3383-Project.git
+git clone --branch KenV3 https://github.com/15768365909/CS3383-Project.git
 cd CS3383-Project
 chmod +x mvnw
 SEED_DEMO=true ./mvnw spring-boot:run
 ```
 
-The repository contains several disconnected project branches. `KenV3` is the branch for this
-implementation; cloning the repository's default branch will not get this version.
+`KenV3` is the implementation branch and the repository's default branch.
 
 Open <http://localhost:3383> and sign in with:
 
@@ -196,10 +195,6 @@ Remaining deployment or verification work:
 The current Phase 0 parity matrix is at:
 
 `docs/PARITY.md`
-
-The full phased checklist is at:
-
-`C:\Users\yanpi\.opencode\plan\Project3383-rewrite-checklist.md`
 
 The final acceptance report, including screenshots and QA results, is at:
 
